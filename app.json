@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Dangerous Tracker",
+    "slug": "dangerous-tracker",
+    "version": "1.0.0",
+    "sdkVersion": "48.0.0",
+    "platforms": ["ios", "android"],
+    "location": {
+      "background": true
+    },
+    "permissions": ["LOCATION", "CAMERA"],
+    "dependencies": {
+      "firebase": "^9.0.0",
+      "expo-location": "~14.0.0",
+      "expo-permissions": "~14.0.0"
+    }
+  }
+}
